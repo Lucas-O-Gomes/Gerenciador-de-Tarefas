@@ -1,0 +1,7 @@
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\bin\Debug\gerenciador_de_tarefas.cs.exe.config
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\bin\Debug\gerenciador_de_tarefas.cs.exe
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\bin\Debug\gerenciador_de_tarefas.cs.pdb
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\obj\Debug\gerenciador_de_tarefas.cs.csproj.AssemblyReference.cache
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\obj\Debug\gerenciador_de_tarefas.cs.csproj.CoreCompileInputs.cache
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\obj\Debug\gerenciador_de_tarefas.cs.exe
+C:\Users\lucas.gomes\source\repos\gerenciador_de_tarefas.cs\gerenciador_de_tarefas.cs\obj\Debug\gerenciador_de_tarefas.cs.pdb
